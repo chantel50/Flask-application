@@ -1,0 +1,13 @@
+services:
+  app:
+    build: .
+    ports: 
+      - "5000:5000"
+
+
+  db: 
+    image: postgres:17
+    environment:
+      POSTGRES_USER: appuser
+      POSTGRES_PASSWORD: dvpassword
+      POSTGRES_DB: appdb
